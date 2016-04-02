@@ -1,6 +1,6 @@
 The current release(s) of WinDivert, on which this project depends, are compiled using VS 2012. When creating MSI installers for software the uses this library, this adds an extra dependency, the CRT for VS 2012. Recompiling WinDivert is desirable because this way your entire project will share the same CRT and you'll only have to bundle in a single MSM module for the CRT that your current version of VS uses and includes.
 
-To fully compile WinDivert, you need the Windows Driver Development Kit and, if you intend to distribute, of course the ability to sign drivers. However, as outlined [here](https://github.com/basil00/Divert/issues/63), it's not necessary to recompile the `sys` files to recompile the `dll` files.
+To fully compile WinDivert, you need the Windows Driver Development Kit and, if you intend to distribute, a valid certificate with which to sign drivers. However, as outlined [here](https://github.com/basil00/Divert/issues/63), it's not necessary to recompile the `sys` files to recompile the `dll` files.
 
 The solution is outlined in the linked post above.
 ***   
