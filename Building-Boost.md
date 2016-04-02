@@ -1,5 +1,3 @@
-# Building Boost
-
 HttpFilteringEngine requires several boost libraries. These include `::asio`, `::system`, `::iostreams` and various containers/algorithms that are header-only implementations. Since we need to build with `::iostreams` supporting compression, we'll need the following:
 
 * [bzip2](http://www.bzip.org/1.0.6/bzip2-1.0.6.tar.gz)
