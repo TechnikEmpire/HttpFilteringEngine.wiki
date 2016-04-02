@@ -1,5 +1,3 @@
-#Building OpenSSL
-
 OpenSSL is required for intercepting, filtering and re-encrypting secure traffic. This guide will cover compiling both 32 and 64 bit shared libraries for openSSL. There are some special requirements for doing this, so ensure that you've satisfied all of the requirements listed on the Collecting And Building Dependencies page.
 
 Download the latest version of openSSL. Keeping current is recommended as new releases frequently patch security holes. At the time of writing, the latest version is 1.0.2d and you can [get it here](https://www.openssl.org/source/openssl-1.0.2d.tar.gz), however you should check to see if a later version is available.
