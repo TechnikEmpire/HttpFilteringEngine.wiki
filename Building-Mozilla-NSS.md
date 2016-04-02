@@ -1,4 +1,3 @@
-#Building Mozilla NSS
 The Mozilla NSS project contains tools such as `certutil` which this project requires for transparently installing and removing its root Certificate Authority certificates into discovered installations of Firefox.
 
 Firefox contains its own managed [list of trusted Certificate Authorities](https://github.com/bagder/ca-bundle/blob/master/ca-bundle.crt), because Firefox by nature does not trust the certificate stores of your device. There is good reason for this, because you can actually install a trusted CA on Windows, for example, without requiring administrator privileges or even prompting the user. This is all an attacker needs to establish a Man In The Middle attack and begin intercepting your encrypted communications.
