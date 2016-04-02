@@ -1,6 +1,4 @@
-# Building http-parser
-
-libStahp uses the speedy, well tested and popular http-parser internally for the purpose of accurately handling things such as http chunked content. This project consists of a single source file so it's trivial to do. 
+HttpFilteringEngine uses the speedy, well tested and popular http-parser internally for the purpose of accurately handling things such as http chunked content. This project consists of a single source file so it's trivial to do. 
 
 Download the latest release of [http-parser](https://github.com/nodejs/http-parser/archive/v2.5.0.zip).
 
