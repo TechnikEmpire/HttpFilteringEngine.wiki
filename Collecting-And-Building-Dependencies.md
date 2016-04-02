@@ -55,4 +55,4 @@ Here is a complete list of all dependencies required for both HttpFilteringEngin
 
 For the dependencies required by the Stahp It WPF application, you don't need to worry about most of those. The vast majority are handled on a project level and you'll be prompted to update via NuGet. Only IKVM, Apache OpenNLP and ModernUiCharts require any custom action.
 
-Start by [setting up boost](https://github.com/TechnikEmpire/StahpIt/wiki/Building-Boost).
+Start by setting up boost.
